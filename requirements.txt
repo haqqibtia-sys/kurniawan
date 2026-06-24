@@ -1,2 +1,2 @@
-stremlit
-google-generativeai
+google-genai
+streamlit
